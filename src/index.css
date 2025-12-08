@@ -1,3 +1,10 @@
+:root {
+  --primary-color: #3A86FF;
+  --secondary-color: #FFBE0B;
+  --background-color: #1A1A1D;
+  --neutral-color: #F5F5F7;
+}
+
 body {
   margin: 0;
   padding: 0;
