@@ -1,0 +1,10 @@
+#gamemode-wrapper {
+    width: 100%;
+    height: 100%;
+    background-color: #141414;
+}
+
+#selector-div {
+    padding: 2rem;
+    background-color: white;
+}
