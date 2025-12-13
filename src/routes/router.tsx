@@ -1,6 +1,7 @@
 import { createBrowserRouter } from "react-router";
 import RulesPage from "../pages/RulesPage";
 import MainPage from "../pages/MainPage";
+import GamePage from "../pages/GamePage";
 
 export default createBrowserRouter([
   {
@@ -9,7 +10,7 @@ export default createBrowserRouter([
   },
   {
     path: "/game",
-    element: <div>Game</div>,
+    element: <GamePage />,
   },
   {
     path: "/settings",

@@ -6,8 +6,19 @@ export default function MainPage() {
     <>
       <div id="gamemode-wrapper">
         <nav id="selector-div">
-          <Link to="/game/singleplayer">Singleplayer</Link>
-          <Link to="/game/multiplayer">Multiplayer</Link>
+          <h1>Select Gamemode</h1>
+          <div id="div-selector-down">
+            <Link to="/game/singleplayer">
+              <div className="button">
+                <p>Singleplayer</p>
+              </div>
+            </Link>
+            <Link to="/game/singleplayer">
+              <div className="button">
+                <p>Multiplayer</p>
+              </div>
+            </Link>
+          </div>
         </nav>
       </div>
     </>
